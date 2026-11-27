@@ -661,58 +661,21 @@
   }
 </style>
 
-<div class="container mt-5">
-      <h2 class="mb-4">Precio de Grúas</h2>
-
-      <!-- Tabla estándar de Bootstrap (7 filas x 3 columnas) -->
-      <table class="table table-bordered table-striped table-hover">
-        <thead class="table-dark">
-          <tr>
-            <th scope="col">Grúa</th>
-            <th scope="col">Hora</th>
-            <th scope="col">Precio</th>
-          </tr>
-        </thead>
+<div class="precios-gruas" id="precios">
+    <h2>Precio de grúas</h2>
+    <table aria-label="Precios de arriendo de grúas">
+        <thead><tr><th scope="col">Grúa</th><th scope="col">Horas</th><th scope="col">Precio (CLP)</th></tr></thead>
         <tbody>
-          <!-- Fila 1 -->
-          <tr>
-            <td>[50 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$400.000]</td>
-          </tr>
-          <!-- Fila 2 -->
-          <tr>
-            <td>[100 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$800.000]</td>
-          </tr>
-          <!-- Fila 3 -->
-          <tr>
-            <td>[160 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$1.280.000]</td>
-          </tr>
-          <!-- Fila 4 -->
-          <tr>
-            <td>[220 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$1.760.000]</td>
-          </tr>
-          <!-- Fila 5 -->
-          <tr>
-            <td>[300 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$2.400.000]</td>
-          </tr>
-          <!-- Fila 6 -->
-          <tr>
-            <td>[350 Ton]</td>
-            <td>[8 Hrs]</td>
-            <td>[$2.800.000]</td>
-          </tr>
+            <tr><td>50 Ton</td><td>8 Hrs</td><td>$400.000</td></tr>
+            <tr><td>100 Ton</td><td>8 Hrs</td><td>$800.000</td></tr>
+            <tr><td>160 Ton</td><td>8 Hrs</td><td>$1.280.000</td></tr>
+            <tr><td>220 Ton</td><td>8 Hrs</td><td>$1.760.000</td></tr>
+            <tr><td>300 Ton</td><td>8 Hrs</td><td>$2.400.000</td></tr>
+            <tr><td>350 Ton</td><td>8 Hrs</td><td>$2.800.000</td></tr>
         </tbody>
-      </table>
-    </div>
+    </table>
+    <p>Valores referenciales por 8 horas de arriendo, sujetos a confirmación.</p>
+</div>
 
             <form class="formulario-arriendo"
                   id="formularioArriendo">
